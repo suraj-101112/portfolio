@@ -7,7 +7,7 @@ const LINKEDIN = "https://linkedin.com/in/suraj-survase-885213279";
 const PHONE = "9960185484";
 
 const projects = [
-  { name: "B2B Inventory", text: "Web app for products, suppliers, orders, payments and reports.", tech: "Java, Spring Boot, React, MySQL", link: GITHUB + "/b2b-inventory-management" },
+  { name: "B2B Inventory", text: "Web app for products, suppliers, orders, payments and reports.", tech: "Java, Spring Boot, React, MySQL", link: GITHUB + "/b2b-inventory-management" , demo: "https://b2b-inventory-web.vercel.app"},
   { name: "Lung Cancer Detection", text: "Group project that detects lung cancer using a CNN.", tech: "Python, TensorFlow, Flask" },
   { name: "Stock Trading Simulator", text: "Shows stock prices, calculates cost and checks balance before purchase.", tech: "Core Java" },
   { name: "Rule-Based Chatbot", text: "Replies to common inputs using string matching and conditions.", tech: "Core Java" },
@@ -128,6 +128,7 @@ export default function App() {
                 <p>{p.text}</p>
                 <small>{p.tech}</small>
                 {p.link && <a href={p.link}>View code</a>}
+                {p.demo && <a href={p.demo}>Live demo</a>}
               </article>
             ))}
           </div>
