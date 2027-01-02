@@ -1,3 +1,10 @@
-Run: npm install, then npm run dev
-Put your picture at public/photo.jpg
-Change the email in src/App.jsx
+# Suraj Survase | Portfolio
+
+Personal portfolio built with React and Vite.
+
+Live: https://portfolio-sage-delta-39.vercel.app
+
+## Run locally
+
+    npm install
+    npm run dev
